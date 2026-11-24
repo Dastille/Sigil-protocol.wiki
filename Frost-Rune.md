@@ -1,6 +1,6 @@
 # Frost Rune (cold storage)
 
-*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (commit `576edd2`) on Linux.*
+*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (the main build of 24 November 2026) on Linux.*
 
 **Frost Rune** spreads one Sigil across several USB drives (or disks) that you store unplugged (“cold”). With the default four drives, any two are enough to get your file back. Losing or breaking two drives is fine. The commands are `sigil frost place` and `sigil frost mend` (alias of `frost`: `frost-rune`). Older command names `kit` and `cold-usb` still work, but they are deprecated.
 

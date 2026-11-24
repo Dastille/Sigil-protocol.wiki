@@ -1,6 +1,6 @@
 # Ward
 
-*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (commit `576edd2`) on Linux.*
+*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (the main build of 24 November 2026) on Linux.*
 
 A plain Sigil protects a file from **damage**, not from **reading**: anyone who has the file can open it. A **Ward** is the lock that keeps it private. There is no `ward` command. You add the lock when you inscribe the file, and you use the same lock when you open it.
 

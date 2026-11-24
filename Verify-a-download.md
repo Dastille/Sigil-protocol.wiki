@@ -1,6 +1,6 @@
 # Verify a download
 
-*Version 1.0, 24 November 2026. The public key matches `keys/sigil-release.pub` on main (commit `576edd2`). No official release has been signed yet.*
+*Version 1.0, 24 November 2026. The public key matches `keys/sigil-release.pub` on main (checked 24 November 2026). No official release has been signed yet.*
 
 When a GitHub release is published, it includes a `SHA256SUMS` file listing a checksum of every file in the release. Checking those checksums catches accidental damage. It does **not** catch a swapped file, because whoever can replace a program can also rewrite the checksum list.
 

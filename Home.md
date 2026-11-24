@@ -3,7 +3,7 @@ Welcome to the Sigil-protocol wiki!
 # Sigil wiki
 
 *Plain-English guide. Version 1.0, 24 November 2026.
-Commands and output on these pages were checked against Sigil 1.0.0 (commit `576edd2`) on Linux, unless a page says otherwise.*
+Commands and output on these pages were checked against Sigil 1.0.0 (the main build of 24 November 2026) on Linux, unless a page says otherwise.*
 
 Sigil wraps a file or folder into one `.sg1` file (called a **Sigil**) that carries its own spare repair data. If part of that copy is damaged later — a failing disk, a cut-off download, or slow “bit rot” over the years — Sigil can often rebuild the original exactly, and it tells you plainly when it cannot. It can also lock a file with a passphrase or a key.
 

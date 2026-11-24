@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-*Version 1.0, 24 November 2026. Answers are from Sigil 1.0.0 (commit `576edd2`) and the checks described on the other wiki pages, unless marked otherwise.*
+*Version 1.0, 24 November 2026. Answers are from Sigil 1.0.0 (the main build of 24 November 2026) and the checks described on the other wiki pages, unless marked otherwise.*
 
 **How do I install Sigil?**
 Build it from source; there is no official signed download yet. See [Getting started](Getting-started). It is not an apt package, so `apt-get update` will not update it.

@@ -1,6 +1,6 @@
 # Log and backups
 
-*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (commit `576edd2`) on Linux. Sigil prints full paths; they are shortened here.*
+*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (the main build of 24 November 2026) on Linux. Sigil prints full paths; they are shortened here.*
 
 A **segment log** is an archive that only grows. Each time you back up a folder, Sigil wraps every new or changed file as its own Sigil (a **segment**) and adds a line to the log’s list (the **INDEX**). Old entries are never rewritten. If the log is **signed**, a key you hold vouches for every addition, so you can later prove the archive was not altered. The log lives in a folder named `NAME.sigil/`.
 

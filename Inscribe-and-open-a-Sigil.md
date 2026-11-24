@@ -1,6 +1,6 @@
 # Inscribe and open a Sigil
 
-*Version 1.0, 24 November 2026. Commands checked against Sigil 1.0.0 (commit `576edd2`). The examples were captured on Linux with that build.*
+*Version 1.0, 24 November 2026. Commands checked against Sigil 1.0.0 (the main build of 24 November 2026). The examples were captured on Linux with that build.*
 
 **Inscribe** means “make a Sigil”. The command is `sigil seal` (alias: `inscribe`). **De-scribe** means “get the original back”. The command is `sigil unseal` (aliases: `de-scribe`, `describe`).
 

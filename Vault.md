@@ -1,6 +1,6 @@
 # Vault
 
-*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (commit `576edd2`) on Linux. Sigil prints full paths; they are shortened here.*
+*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (the main build of 24 November 2026) on Linux. Sigil prints full paths; they are shortened here.*
 
 A **vault** keeps versions of a file or folder you still edit. Each version is its own Sigil. Editing never rewrites an old version. When you commit, Sigil makes a new version and points the “tip” at it. The older copies stay as they were. `vault` also has the alias `backup`.
 

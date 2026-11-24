@@ -1,6 +1,6 @@
 # Scry and Mend
 
-*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (commit `576edd2`) on Linux.
+*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (the main build of 24 November 2026) on Linux.
 The damaged files below were made on purpose from `photo.sg1` (the 2.2 MB example in [Getting started](Getting-started)), by overwriting part of it or flipping random bits.*
 
 ## The short version

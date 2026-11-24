@@ -1,6 +1,6 @@
 # Recovery folder
 
-*Version 1.0, 24 November 2026. Output captured from the script in Sigil 1.0.0 (commit `576edd2`) on Linux, using that same `sigil` program as the included binary.*
+*Version 1.0, 24 November 2026. Output captured from the script in Sigil 1.0.0 (the main build of 24 November 2026) on Linux, using that same `sigil` program as the included binary.*
 
 A `.sg1` file is not self-extracting: opening or repairing it needs the `sigil` program (or the web lab). A **recovery folder** is a small companion directory you keep next to an archive so that, years later, you still have the program, a checksum list, the format specification, and a plain-English instruction file.
 

@@ -1,6 +1,6 @@
 # Reflection and Seal
 
-*Version 1.0, 24 November 2026. Sizes captured from Sigil 1.0.0 (commit `576edd2`) on Linux, wrapping the same 2,270,725-byte file (`photo.bin`).*
+*Version 1.0, 24 November 2026. Sizes captured from Sigil 1.0.0 (the main build of 24 November 2026) on Linux, wrapping the same 2,270,725-byte file (`photo.bin`).*
 
 When you inscribe a file, you choose how much repair data to carry. More repair data means a larger Sigil and a better chance of surviving heavier damage. The choice is `--mode`, which accepts `reflection`, `seal`, or `glyph`. The default is `reflection`.
 

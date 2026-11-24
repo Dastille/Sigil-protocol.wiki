@@ -1,6 +1,6 @@
 # Getting started
 
-*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (commit `576edd2`) on Linux.*
+*Version 1.0, 24 November 2026. Output captured from Sigil 1.0.0 (the main build of 24 November 2026) on Linux.*
 
 ## 1. Install
 
@@ -18,7 +18,7 @@ This puts the `sigil` program in your personal program folder (`~/.cargo/bin`). 
 
 ```
 $ sigil --version
-sigil 1.0.0 (commit 576edd2)
+sigil 1.0.0 (commit 1a2b3c4)
 ```
 
 The part in brackets is the exact source commit this copy was built from. A `-dirty` suffix means the checkout had uncommitted changes; `unknown` means it was built without git (for example from a source archive).
